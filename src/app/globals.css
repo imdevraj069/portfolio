@@ -28,6 +28,7 @@
     color: var(--text-primary);
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
     overflow-x: hidden;
+    cursor: url('/cursor.png') auto;
   }
 
   ::-webkit-scrollbar { width: 6px; }
